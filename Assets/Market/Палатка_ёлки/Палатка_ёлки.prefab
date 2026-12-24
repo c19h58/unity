@@ -330,36 +330,79 @@ MonoBehaviour:
     motion: {fileID: 9100000, guid: 025dfa7f4fd0c9f4d9c7f4c8c603abe1, type: 2}
     outfit: {fileID: 2100000, guid: 4a371e2a350095a4faa83fbb83d2101b, type: 2}
     scale: 1
-  - firstName: "\u0421\u0435\u043C\u0451\u043D"
-    model: {fileID: 8351030524166790494, guid: 5b8db8282eb4f5f47a7182435386a00c, type: 3}
-    motion: {fileID: 9100000, guid: 025dfa7f4fd0c9f4d9c7f4c8c603abe1, type: 2}
-    outfit: {fileID: 2100000, guid: ecf9b8c9c4d6602469d5233ed0991437, type: 2}
-    scale: 0.97
+    pace: 1
   - firstName: "\u0412\u0435\u0440\u0430"
     model: {fileID: 7098059486851313873, guid: 89f6fb40de39adc4aa46dec7b67bb2b1, type: 3}
     motion: {fileID: 22100000, guid: 566d69332553e7e41bf3e5b63366be6c, type: 2}
     outfit: {fileID: 2100000, guid: 4f55b0f086caca3468d21a408980dd79, type: 2}
     scale: 1
-  - firstName: "\u041D\u0438\u043D\u0430"
-    model: {fileID: 2986738983146219166, guid: 32ac1210164b1874db880ae693b16f43, type: 3}
-    motion: {fileID: 22100000, guid: 566d69332553e7e41bf3e5b63366be6c, type: 2}
-    outfit: {fileID: 2100000, guid: af99bda0ce51c244088314207ee357db, type: 2}
-    scale: 0.97
-  - firstName: "\u0422\u0430\u043C\u0430\u0440\u0430"
-    model: {fileID: 8501280419412792263, guid: 2817d2c55b7c95a459dfad4eca12ebf6, type: 3}
-    motion: {fileID: 22100000, guid: 566d69332553e7e41bf3e5b63366be6c, type: 2}
-    outfit: {fileID: 2100000, guid: 2b531cf662edbff44bf0de93f6f23212, type: 2}
-    scale: 1
+    pace: 1
   - firstName: "\u041E\u043B\u0435\u0433"
     model: {fileID: 3724501319163405235, guid: ccbc5e69b421b6240879b3cf911781bb, type: 3}
     motion: {fileID: 22100000, guid: 3ee00896fa3a6224da337d4e04dbdc1a, type: 2}
     outfit: {fileID: 2100000, guid: 777a60bd11491834797540bf29093f9e, type: 2}
     scale: 1
+    pace: 1
+  - firstName: "\u0418\u043B\u044C\u044F"
+    model: {fileID: 6401379457547156099, guid: 3c6e6fbb0267e7a4f83aca94e2042946, type: 3}
+    motion: {fileID: 22100000, guid: 654e62b415207754bbd853dd48834031, type: 2}
+    outfit: {fileID: 2100000, guid: 6d420fc781395a345873ce783f47c912, type: 2}
+    scale: 0.98400474
+    pace: 1.08
+  - firstName: "\u041D\u0438\u043D\u0430"
+    model: {fileID: 2986738983146219166, guid: 32ac1210164b1874db880ae693b16f43, type: 3}
+    motion: {fileID: 22100000, guid: 566d69332553e7e41bf3e5b63366be6c, type: 2}
+    outfit: {fileID: 2100000, guid: af99bda0ce51c244088314207ee357db, type: 2}
+    scale: 0.97
+    pace: 1
+  - firstName: "\u0421\u0435\u043C\u0451\u043D"
+    model: {fileID: 8351030524166790494, guid: 5b8db8282eb4f5f47a7182435386a00c, type: 3}
+    motion: {fileID: 9100000, guid: 025dfa7f4fd0c9f4d9c7f4c8c603abe1, type: 2}
+    outfit: {fileID: 2100000, guid: ecf9b8c9c4d6602469d5233ed0991437, type: 2}
+    scale: 0.97
+    pace: 1
   - firstName: "\u0410\u043D\u0434\u0440\u0435\u0439"
     model: {fileID: 1657073520274996209, guid: 447a94c43d113ff42882019c9a4fe260, type: 3}
     motion: {fileID: 22100000, guid: 3ee00896fa3a6224da337d4e04dbdc1a, type: 2}
     outfit: {fileID: 2100000, guid: 33cf6a69331d9154cbca13ea95699dd9, type: 2}
     scale: 0.97
+    pace: 1
+  - firstName: "\u041F\u0430\u0432\u0435\u043B"
+    model: {fileID: 7919036465760802680, guid: dabfbb0dc0a3bc3479a26af7306461a6, type: 3}
+    motion: {fileID: 22100000, guid: 3a7aaad6f9eb400498d3ed154313e06b, type: 2}
+    outfit: {fileID: 2100000, guid: 808531c32a64ea74eb5aa99854531028, type: 2}
+    scale: 0.9351399
+    pace: 1.13
+  - firstName: "\u0422\u0430\u043C\u0430\u0440\u0430"
+    model: {fileID: 8501280419412792263, guid: 2817d2c55b7c95a459dfad4eca12ebf6, type: 3}
+    motion: {fileID: 22100000, guid: 566d69332553e7e41bf3e5b63366be6c, type: 2}
+    outfit: {fileID: 2100000, guid: 2b531cf662edbff44bf0de93f6f23212, type: 2}
+    scale: 1
+    pace: 1
+  - firstName: "\u0410\u0440\u043A\u0430\u0434\u0438\u0439"
+    model: {fileID: 2469767381559279662, guid: 040a71e62ba5b454caa614359504e696, type: 3}
+    motion: {fileID: 22100000, guid: 9c35966f892195f44bb3ec5a7c0f0605, type: 2}
+    outfit: {fileID: 2100000, guid: bbcf66637f9ba7546a8f1d47fa20cf0e, type: 2}
+    scale: 1.0395823
+    pace: 0.87
+  - firstName: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439"
+    model: {fileID: 6257952663588012856, guid: 81370ddc56ce8df46959231cf04b32f4, type: 3}
+    motion: {fileID: 22100000, guid: e18f57614a0075643bafed75b3c464a3, type: 2}
+    outfit: {fileID: 2100000, guid: 28225812e65e87547ae3b7492a66fe75, type: 2}
+    scale: 0.97516304
+    pace: 0.95
+  - firstName: "\u0411\u043E\u0440\u0438\u0441"
+    model: {fileID: 9067592151146442229, guid: 4a3b18e08cb18f749be3b2d2f3b7ccec, type: 3}
+    motion: {fileID: 22100000, guid: e1446133904305a4ca0b5aac593456df, type: 2}
+    outfit: {fileID: 2100000, guid: 25bdac6f8a1dcfe43b0faca98108ca58, type: 2}
+    scale: 0.9479684
+    pace: 0.91
+  - firstName: "\u0414\u0435\u043D\u0438\u0441"
+    model: {fileID: 6164554594372878047, guid: 87bfb8ceaf7945148a6f6fe57216e404, type: 3}
+    motion: {fileID: 22100000, guid: 2a8ea4b43ae36364d944dde29ff1d177, type: 2}
+    outfit: {fileID: 2100000, guid: dbab90d6cd5968d4299c1761ee648cf9, type: 2}
+    scale: 1.0404599
+    pace: 1.04
   trees:
   - trunk: {fileID: 35911}
     branches:

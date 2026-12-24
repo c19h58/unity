@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: nb_patrol
+  m_Controller: {fileID: 9100000, guid: 025dfa7f4fd0c9f4d9c7f4c8c603abe1, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 4311103567261484453, guid: 418fe66b5a0cac94db06daedb02a46ec, type: 3}
+    m_OverrideClip: {fileID: -453040356435434548, guid: 72817053052007942b59cce901036fc1, type: 3}
+  - m_OriginalClip: {fileID: 7225772272119380135, guid: 418fe66b5a0cac94db06daedb02a46ec, type: 3}
+    m_OverrideClip: {fileID: 4635838202854504315, guid: 72817053052007942b59cce901036fc1, type: 3}

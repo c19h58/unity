@@ -3,8 +3,9 @@ using UnityEngine.UI;
 
 internal sealed class SalesDisplay
 {
-    readonly Text totals, prompt;
-    int lastStock = -1;
+    readonly Text totals, prompt, supply;
+    int lastStock = -1, lastCash, lastTransit;
+    bool lastCanBuy;
 
     public SalesDisplay(Transform owner)
     {
@@ -19,6 +20,9 @@ internal sealed class SalesDisplay
             new Vector2(340, 54), new Color32(255, 202, 115, 255));
         prompt = Panel(root.transform, "Заказ", new Vector2(.5f, 0), new Vector2(0, 30),
             new Vector2(740, 84), Color.white);
+        supply = Panel(root.transform, "Закупка", Vector2.one, new Vector2(-24, -86),
+            new Vector2(340, 76), Color.white);
+        supply.fontSize = 19;
     }
 
     static Text Panel(Transform parent, string name, Vector2 anchor, Vector2 position,
@@ -42,12 +46,20 @@ internal sealed class SalesDisplay
         return label;
     }
 
-    public void Show(int stock, int revenue, string message)
+    public void Show(int stock, int cash, string message, bool canBuy, int transit, int cost)
     {
-        if (stock != lastStock)
+        if (stock != lastStock || cash != lastCash || transit != lastTransit || canBuy != lastCanBuy)
         {
-            totals.text = $"Ёлки   {stock}     •     Касса   {revenue} ₽";
+            totals.text = $"Ёлки   {stock}     •     Касса   {cash} ₽";
+            supply.transform.parent.gameObject.SetActive(canBuy || transit > 0);
+            string hint = canBuy ? $"[B]  Купить ёлку за {cost} ₽" : "";
+            if (canBuy && cash < cost) hint = $"Не хватает {cost - cash} ₽";
+            if (transit > 0) hint += (canBuy ? "\n" : "") + $"В пути — {transit} шт.";
+            supply.text = hint;
             lastStock = stock;
+            lastCash = cash;
+            lastTransit = transit;
+            lastCanBuy = canBuy;
         }
         prompt.text = message;
     }
